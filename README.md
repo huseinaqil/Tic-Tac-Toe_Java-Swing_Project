@@ -95,4 +95,4 @@ Database ini hanya berisi **satu tabel**: `players`
 https://github.com/huseinaqil/Tic-Tac-Toe_Java-Swing_Project
 
 ## Link Video
-YouTube: (Isi link di sini)
+YouTube: https://www.youtube.com/watch?v=bfDS0SaPsZs
